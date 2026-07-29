@@ -23,7 +23,7 @@ import "../styles/analytics.css";
 import "../styles/charts.css";
 import "../styles/loading.css";
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = import.meta.env.VITE_API_URL;
 
 const getResponseTime = (api) =>
   Number(api.responseTime ?? api.response_time ?? api.latency ?? 0) || 0;

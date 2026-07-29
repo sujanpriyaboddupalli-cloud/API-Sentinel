@@ -12,7 +12,7 @@ import EditApiModal from "../components/EditApiModal";
 import DeleteConfirmationModal from "../components/DeleteConfirmationModal";
 import "../styles/table.css";
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = import.meta.env.VITE_API_URL;
 
 const Endpoints = () => {
   const [apis, setApis] = useState([]);
